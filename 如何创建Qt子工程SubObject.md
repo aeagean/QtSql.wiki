@@ -1,5 +1,11 @@
-# 1. ![创建目录工程](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/directoryStructure.png)
-# 2. ![创建目录工程](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/directoryStructure2.png)
-# 3. ![创建目录工程](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/directoryStructure3.png)
-# 4. ![main.cpp调用子工程接口](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/main_cpp.png)
-# 5. ![程序运行截图](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/output.png)
+# 1. 目录结构
+## （1） 带Demo.pro显示的目录结构
+![创建目录工程](https://github.com/aeagean/QtSql/blob/1.0/Demo/Resources/directoryStructure.png)
+## （2） Qt下显示的目录结构 
+![创建目录工程](https://github.com/aeagean/QtSql/blob/1.0/Demo/Resources/directoryStructure2.png)
+## （3） linux下的目录结构
+![创建目录工程](https://github.com/aeagean/QtSql/blob/1.0/Demo/Resources/directoryStructure3.png)
+# 2. main.cpp调用子工程接口 
+![main.cpp调用子工程接口](https://github.com/aeagean/QtSql/blob/1.0/Demo/Resources/main_cpp.png)
+# 3. 程序运行截图
+![程序运行截图](https://github.com/aeagean/QtSql/blob/1.0/Demo/Resources/output.png)
