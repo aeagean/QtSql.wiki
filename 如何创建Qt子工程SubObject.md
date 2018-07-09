@@ -1,0 +1,5 @@
+# 1. ![创建目录工程](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/directoryStructure.png)
+# 2. ![创建目录工程](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/directoryStructure2.png)
+# 3. ![创建目录工程](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/directoryStructure3.png)
+# 4. ![main.cpp调用子工程接口](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/main_cpp.png)
+# 5. ![程序运行截图](https://github.com/aeagean/QtSql/tree/1.0/Demo/Resources/output.png)
